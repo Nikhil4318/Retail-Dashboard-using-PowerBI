@@ -1,0 +1,101 @@
+ORDER_ID,CUSTOMER_ID,CUSTOMER_NAME,GENDER,AGE,PHONE_NO,EMAIL,CITY,ORDER_DATE,PRODUCT,CATEGORY,QTY,UNIT_PRICE,DISCOUNT,TOTAL_AMOUNT,PAYMENT_MODE,ORDER_STATUS,RETURNED,RATING,STORE
+1155,C104,Sai Sharma,F,51,9222019401,sai.sharma@@outlook.com,Chennai,2025-12-03,Soap Bar,Personal Care,4,42,15,168,Cash,Delivered,Y,3.7,Online
+1201,C148,Mahesh  Rao,M,15,9709817231,mahesh..rao@yahoo.com,Vijayawada,2025-12-08,Sugar 1kg,Grocery,3,48,15,122.4,Debit Card,Returned,N,4,Online
+1074,C158,Divya Reddy,Other,60,9876543210,divya.reddy@yahoo.com,Guntur,2025-04-14,Shampoo 200ml,Personal Care,4,5,10,700,Cash,Cancelled,N,2,Store-03
+1348,C139,Harika Reddy,F,15,9758830768,harika.reddy@yahoo.com,Chennai,2025-04-03,Notebook,Stationery,3,55,15,165,GPay,Delivered,Y,6,Store-01
+1115,C139,Sai Naidu,F,15,96422 57889,sai.naidu@yahoo.com,Vizag,2026-09-09,Sunflower Oil 1L,Grocery,2,140,10,280,Cash,in-transit,Y,2,Website
+1060,C158,Singh Pooja,M,15,9159277244,singh.pooja@gmail.com,Vizag,2026-10-06,Toor Dal 1kg,Grocery,5,165,0.1,1809.708757467,Credit Card,Delivered,Y,0,Website
+1016,C158,Reddy Anitha,F,41,9941307871,reddy.anitha@gmail.com,Hyderabad,2025-11-18,Toor Dal 1kg,Grocery,3,5,0.05,825,UPI,in-transit,Y,5,Online
+1106,C158,Kiran Rao,F,15,9746910000,KIRAN.RAO@gmail.com,Vizag,2025-04-07,Shampoo 200ml,Personal Care,1,2.19,0.1,175,UPI,Delivered,Y,5,Online
+1448,C148,Mahesh Naidu,F,57,9429994174,mahesh.naidu@gmail.com,Hyderabad,2025-03-10,Soap Bar,Personal Care,10,42,10,756,Cash,Delivered,N,5,Online
+1476,C317,Anitha Gupta,Other,59,9843846625,anitha.gupta@@outlook.com,Chennai,2025-11-19,Shampoo 200ml,Personal Care,10,175,0,1750,Credit Card,in-transit,N,7,Store-05
+1669,C389,Srinivas Goud,M,28,9873342996,srinivas.goud@@outlook.com,Guntur,2024-12-12,Sunflower Oil 1L,Misc,2,140,10,270,UPI,Delivered,N,1,Store-02
+1574,C281,Manoj Naidu,M,25,9416275371,manoj.naidu@@outlook.com,Vijayawada,2025-02-11,Notebook,Stationery,9,55,15,420.75,Cash,Cancelled,N,0,Website
+1683,C401,Naveen Joshi,M,25,9876543210,naveen.joshi@@outlook.com,Hyderabad,2025-03-07,Tea 250g,Beverages,8,110,10,792,Debit Card,in-transit,Y,5,Online
+1619,C405,Tejaswi Goud,Other,32.132954545,9174176189,tejaswi.goud@@outlook.com,Bangalore,2026-12-05,Toor Dal 1kg,Grocery,1,165,10,165,Credit Card,in-transit,N,5,Website
+1460,C444,Srinivas Reddy,M,25,9876543210,srinivas.reddy@@outlook.com,Hyderabad,2026-05-14,Biscuits Packet,Snacks,6,5,0.05,171,UPI,Delivered,N,7,Online
+1586,C185,Naveen Varma,M,25,9745893618,naveen.varma@@outlook.com,Vijayawada,2025-08-19,Detergent 1kg,Household,6,120,15,720,UPI,Returned,N,3,Online
+1483,C210,Pooja Goud,Other,38,98668 44055,pooja.goud@@outlook.com,Vijayawada,2025-03-08,Toor Dal 1kg,Grocery,8.5,165,0.1,1262.25,Net Banking,Delivered,Y,3.7,Store-02
+1657,C275,Prasad Das,F,29,9766569145,prasad.das@@outlook.com,Guntur,2024-12-31,Soap Bar,Personal Care,3,42,0.1,113.4,UPI,Shipped,Y,3,Store-02
+1681,C254,Shruthi Goud,F,58,9648507725,shruthi.goud@@outlook.com,Chennai,2026-01-15,Sunflower Oil 1L,Grocery,4,140,0.05,532,GPay,Delivered,N,3,Store-03
+1636,C496,Tejaswi Kumar,F,15,9974368461,tejaswi.kumar@@outlook.com,Bangalore,2025-02-12,Toor Dal 1kg,Grocery,8.5,165,5,1332.38,Net Banking,Delivered,Y,3.7,Store-01
+1817,C255,Kiran Gupta,M,27,9322209787,kiran.gupta@@outlook.com,Chennai,2024-10-26,Biscuits Packet,Misc,2,5,0,60,Credit Card,Pending,N,1,Online
+1931,C259,Ravi Nair,M,69,9882128839,ravi.nair@@outlook.com,Bangalore,2026-06-16,Biscuits Packet,Snacks,1,30,0,30,Credit Card,Delivered,Y,5,Online
+1463,C447,Lakshmi Singh,M,47,9876543210,lakshmi.singh@yahoo.com,Chennai,2024-07-09,Sunflower Oil 1L,Misc,4,140,0.05,1809.708757467,Credit Card,Shipped,N,3.7,Store-04
+1382,C148,Suresh Naidu,M,69,9747856457,suresh.naidu@yahoo.com,Vizag,2025-05-05,Sugar 1kg,Grocery,1,48,10,48,Cash,Delivered,Y,5,Website
+1032,C148,�kiran�patel,Other,25,9876543210,�kiran�patel@yahoo.com,Guntur,2024-05-06,Toor Dal 1kg,Grocery,3,165,0,1809.708757467,Net Banking,Pending,N,5,Online
+1662,C189,Harika Babu,Other,15,9594781870,harika.babu@yahoo.com,Chennai,2024-12-23,Toor Dal 1kg,Other,10,165,10,1809.708757467,Cash,in-transit,Y,5,Store-03
+1646,C192,Venkat Naidu,M,9,9260215898,venkat.naidu@yahoo.com,Vijayawada,2024-12-23,Biscuits Packet,Snacks,8,30,10,240,Cash,Shipped,N,1,Store-02
+1605,C377,Nandini Rao,M,32.132954545,9876543210,nandini.rao@yahoo.com,Vizag,2024-09-19,Sunflower Oil 1L,Grocery,6.5,140,15,910,UPI,Pending,N,3.7,Online
+1603,C324,Shruthi Gupta,M,43,92828 46413,shruthi.gupta@yahoo.com,Guntur,2026-05-10,Soap Bar,Personal Care,3,42,5,126,UPI,Delivered,Y,3.7,Store-01
+1596,C321,Karthik Rao,M,31,9038001669,karthik.rao@yahoo.com,Bangalore,2026-12-05,Shampoo 200ml,Personal Care,5,175,0.05,831.25,paytm,Delivered,N,1,Store-03
+1695,C362,Swathi Kumar,M,65,9932893870,swathi.kumar@yahoo.com,Vijayawada,2024-07-07,Sugar 1kg,Grocery,4,48,5,187,paytm,Delivered,N,4.5,Store-04
+1692,C374,Prasad Goud,M,70,9300814617,prasad.goud@yahoo.com,Guntur,2025-06-23,Shampoo 200ml,Personal Care,5,175,10,865,Credit Card,Delivered,N,3.7,Store-03
+1512,C380,Kavitha Reddy,M,25,9849329050,kavitha.reddy@yahoo.com,Bangalore,2026-12-05,Tea 250g,Beverages,6.5,110,5,715,Credit Card,Returned,N,2,Online
+1579,C436,Nandini Iyer,M,18,9193495693,nandini.iyer@yahoo.com,Guntur,2025-12-01,Toor Dal 1kg,Other,3,0,0.1,445.5,paytm,Delivered,N,5,Online
+1647,C305,Deepak Raju,M,15,9703813623,deepak.raju@yahoo.com,Hyderabad,2024-06-28,Rice 5kg,Grocery,1,320,10,288,UPI,Pending,N,7,Store-05
+1624,C204,Tejaswi Singh,M,32.132954545,9876543210,tejaswi.singh@yahoo.com,Guntur,2025-12-13,Rice 5kg,Grocery,3,320,0.1,864,GPay,Delivered,Y,3.7,Website
+1508,C264,Srinivas Singh,Other,32,93851 72233,srinivas.singh@yahoo.com,Vizag,2024-11-09,Shampoo 200ml,Personal Care,999,5,0,174825,Cash,Cancelled,Y,5,Online
+1453,C431,Yamini Babu,Other,62,9035550805,yamini.babu@yahoo.com,Guntur,2025-09-12,Soap Bar,Other,5,42,5,199.5,Cash,in-transit,Y,4,Store-02
+1650,C276,Ramesh Naidu,Other,25,9968005783,ramesh.naidu@yahoo.com,Vijayawada,2024-11-13,Toor Dal 1kg,Grocery,7,165,0,1155,Credit Card,Shipped,Y,2,Website
+1474,C354,Priya Babu,Other,15,9242482632,priya.babu@yahoo.com,Bangalore,2025-08-06,Sunflower Oil 1L,Misc,3,140,10,1809.708757467,paytm,Cancelled,Y,3.7,Store-05
+1554,C354,Manoj Reddy,F,5,9399701597,manoj.reddy@yahoo.com,Chennai,2025-05-01,Tea 250g,Beverages,10,110,10,1100,Cash,Delivered,N,1,Store-02
+1578,C289,Meena Goud,F,30,9637777136,meena.goud@yahoo.com,Guntur,2025-01-24,Sunflower Oil 1L,Grocery,8,175,10,1120,Cash,Pending,N,5,Store-03
+1595,C437,Ramesh Sharma,F,48,9876543210,ramesh.sharma@yahoo.com,Vijayawada,2025-02-06,Rice 5kg,Grocery,3,320,0.05,912,Net Banking,in-transit,N,5,Online
+1820,C485,Ravi Raju,Other,69,9817961931,ravi.raju@yahoo.com,Guntur,2024-10-06,Soap Bar,Personal Care,2,42,0,84,UPI,in-transit,Y,3.7,Store-05
+1714,C330,Swathi Babu,M,5,9490855396,swathi.babu@yahoo.com,Hyderabad,2025-12-18,Sugar 1kg,Grocery,7,5,15,1809.708757467,Credit Card,Delivered,Y,6,Website
+1529,C384,Suresh Goud,M,15,9401141314,suresh.goud@gmail.com,Hyderabad,2025-10-14,Rice 5kg,Grocery,8.5,320,10,2720,Credit Card,Cancelled,N,5,Store-05
+1626,C246,Deepak Gupta,M,64,9903306362,deepak.gupta@gmail.com,Guntur,2026-01-29,Sugar 1kg,Grocery,8,48,10,384,Credit Card,Delivered,Y,7,Store-02
+1622,C304,Yamini Das,M,22,9125410052,yamini.das@gmail.com,Guntur,2025-10-17,Soap Bar,Personal Care,9,42,0.1,340.2,UPI,Delivered,Y,0,Online
+1616,C253,Varun Nair,M,27,9906767280,varun.nair@gmail.com,Guntur,2025-12-29,Shampoo 200ml,Personal Care,3,175,10,525,Cash,Cancelled,Y,3.7,Store-02
+1482,C276,Karthik Iyer,M,39,9690329353,karthik.iyer@gmail.com,Chennai,2025-01-05,Biscuits Packet,Misc,4,30,10,108,Credit Card,Cancelled,Y,4.5,Online
+1609,C431,Gnanendra Joshi,M,25,9994916351,gnanendra.joshi@gmail.com,Vizag,2024-12-03,Rice 5kg,Grocery,5,320,15,1360,paytm,Pending,Y,3.7,Online
+1461,C168,Naveen Babu,M,25,9833733999,naveen.babu@gmail.com,Vijayawada,2025-06-12,Rice 5kg,Grocery,8,320,5,1809.708757467,Credit Card,Delivered,Y,0,Store-01
+1496,C165,Deepak Das,M,15,9361048066,deepak.das@gmail.com,Chennai,2024-07-06,Tea 250g,Beverages,9,110,10,990,UPI,Delivered,N,5,Store-04
+1680,C462,Shruthi Chowdary,Other,25,9816357853,shruthi.chowdary@gmail.com,Vizag,2024-12-06,Tea 250g,Beverages,4,110,10,440,Cash,Delivered,Y,7,Store-05
+1004,C148,Arjun Naidu,Other,69,95513 13735,arjun.naidu@gmail.com,Bangalore,2024-06-26,Sugar 1kg,Grocery,3,0,10,129.6,Credit Card,Delivered,Y,4,Store-03
+1705,C289,Kavitha Iyer,Other,5,1234567890,kavitha.iyer@gmail.com,Bangalore,2024-06-24,Tea 250g,Beverages,4,110,10,440,Credit Card,Delivered,N,4,Store-02
+1701,C317,Varun Iyer,Other,44,9516122762,varun.iyer@gmail.com,Chennai,2025-02-25,Sunflower Oil 1L,Grocery,8,175,0,1120,UPI,in-transit,N,4,Online
+1541,C342,Pooja Raju,Other,35,9876543210,pooja.raju@gmail.com,Guntur,2025-10-16,Detergent 1kg,Household,2.5,120,10,300,Net Banking,Pending,N,4.5,Website
+1283,C104,Deepak Goud,Other,15,9940671326,deepak.goud@gmail.com,Vijayawada,2025-05-08,Sunflower Oil 1L,Grocery,4,140,10,1809.708757467,UPI,Shipped,N,5,Online
+1550,C158,Kiran Patel,Other,32.132954545,9787773941,kiran.patel@gmail.com,Vijayawada,2024-10-13,Soap Bar,Personal Care,8,42,0,1809.708757467,Net Banking,Returned,Y,0,Store-02
+1533,C289,Nandini Varma,F,25,9564621747,nandini.varma@gmail.com,Chennai,2024-11-01,Detergent 1kg,Household,3,120,10,1809.708757467,UPI,Delivered,Y,3,Online
+1517,C186,Karthik Das,F,25,9265118089,karthik.das@gmail.com,Hyderabad,2026-02-17,Rice 5kg,Grocery,7,320,0.05,2128,UPI,Cancelled,N,2,Online
+1594,C158,Prasad Naidu,F,37,9000295722,prasad.naidu@gmail.com,Vijayawada,2025-05-26,Shampoo 200ml,Personal Care,2,175,15,297.5,Credit Card,Delivered,Y,3.7,Online
+1502,C242,Varun Varma,F,25,9876543210,varun.varma@gmail.com,Chennai,2025-05-12,Notebook,Stationery,9,55,10,495,Credit Card,Pending,Y,5,Website
+1524,C459,Nandini Naidu,F,15,9944796528,nandini.naidu@gmail.com,Guntur,2024-07-18,Soap Bar,Other,9,42,10,378,UPI,Pending,N,3.7,Website
+1733,C463,Anil Goud,Other,48,9456361803,anil.goud@gmail.com,Hyderabad,2025-01-02,Biscuits Packet,Snacks,4,30,10,120,Cash,Delivered,N,7,Online
+1819,C329,Priya Patel,Other,38,9876543210,priya.patel@gmail.com,Vijayawada,2026-03-19,Notebook,Misc,9,55,15,480,Credit Card,Pending,N,0,Store-01
+1857,C399,Prasad.Gupta,M,67,9466630400,prasad.gupta@yahoo.com,Vijayawada,2025-03-03,Sunflower Oil 1L,Grocery,8,5,0.1,1008,Net Banking,Delivered,Y,3.7,Store-01
+1573,C339,Meena.Nair,M,15,96706 04640,meena.nair@outlook.com,Vijayawada,2025-09-08,Rice 5kg,Grocery,2,5,0.1,576,Credit Card,Pending,Y,4,Online
+1075,C139,Sai.Varma,M,19,9197903098,sai.varma@outlook.com,Bangalore,2026-12-05,Soap Bar,Personal Care,2,42,0,84,UPI,Shipped,Y,5,Store-05
+1673,C178,Naveen.Goud,M,32.132954545,9348852272,naveen.goud@outlook.com,Vijayawada,2025-07-21,Tea 250g,Beverages,5,110,0.1,495,Cash,Cancelled,N,3.7,Store-03
+1651,C382,Kiran.Naidu,Other,70,9161433356,kiran.naidu@outlook.com,Vijayawada,2026-06-02,Tea 250g,Beverages,6,110,5,1809.708757467,UPI,Cancelled,N,5,Online
+1659,C189,Kiran.Babu,Other,35,9805767188,kiran.babu@outlook.com,Vizag,2025-06-08,Biscuits Packet,Misc,1,30,5,1809.708757467,Debit Card,Delivered,N,1,Online
+1639,C485,Suresh.Rao,Other,25,9590897013,suresh.rao@outlook.com,Chennai,2025-12-26,Biscuits Packet,Snacks,4,0.38,5,1809.708757467,Cash,Delivered,Y,4.5,Store-05
+1549,C401,Nandini.Patel,F,5,9479193106,nandini.patel@outlook.com,Hyderabad,2025-10-05,Shampoo 200ml,Personal Care,6,175,10,1050,UPI,in-transit,N,3.7,Store-04
+1593,C168,Rahul.Goud,F,35,98172 32306,rahul.goud@outlook.com,Vijayawada,2025-02-01,Shampoo 200ml,Beverages,2,110,0,220,Credit Card,Pending,Y,3.7,Online
+1548,C186,Harika.Sharma,F,23,9375638947,harika.sharma@outlook.com,Hyderabad,2026-12-05,Notebook,Stationery,6,55,0.1,297,Cash,Delivered,Y,2,Online
+1632,C444,Rahul.Rao,M,32.132954545,9630307681,rahul.rao@gmail.com,Bangalore,2026-05-18,Biscuits Packet,Snacks,5,30,10,150,paytm,Returned,Y,3,Store-05
+1405,C104,Arjun.Reddy,Other,31,9206407179,arjun.reddy@gmail.com,Hyderabad,2025-04-18,Biscuits Packet,Misc,1,30,5,28.5,Cash,Cancelled,Y,3.7,Store-01
+1640,C273,Pooja.Varma,F,30,9876543210,pooja.varma@gmail.com,Vijayawada,2024-11-28,Biscuits Packet,Snacks,10,30,5,300,Net Banking,Delivered,N,3.7,Store-02
+1540,C253,Sneha.Varma,F,5,9848621911,sneha.varma@gmail.com,Chennai,2024-10-17,Shampoo 200ml,Personal Care,3,175,10,525,Credit Card,Cancelled,Y,1,Website
+1860,C261,Sai Singh,M,32.132954545,9405638719,sai.singh@@outlook.com,Vizag,2024-07-27,Notebook,Stationery,1,55,10,1809.708757467,UPI,Delivered,N,1,Store-01
+1734,C250,Shruthi Rao,F,37,9251487391,shruthi.rao@@outlook.com,Hyderabad,2025-07-16,Soap Bar,Personal Care,4,42,10,168,Debit Card,Returned,Y,3.7,Online
+1759,C264,Rahul Patel,F,29,9876543210,rahul.patel@@outlook.com,Chennai,2024-11-18,Notebook,Stationery,1,55,0,55,Cash,Shipped,N,3.7,Website
+1832,C391,Ravi Varma,F,56,9269059285,ravi.varma@@outlook.com,Vijayawada,2024-06-08,Toor Dal 1kg,Grocery,10,165,0,1650,Cash,Cancelled,Y,3.7,Website
+1747,C430,Yamini Sharma,F,32.132954545,9580899042,yamini.sharma@@outlook.com,Bangalore,2026-12-05,Detergent 1kg,Household,3,120,0.05,1809.708757467,Cash,Delivered,Y,4,Store-03
+1871,C230,Venkat Babu,M,5,92860 51064,venkat.babu@@outlook.com,Chennai,2026-02-07,Rice 5kg,Grocery,10,4.00,0.05,3040,Credit Card,in-transit,Y,3.7,Online
+1890,C406,Anil Naidu,M,56,9876543210,anil.naidu@@outlook.com,Vizag,2025-02-19,Sugar 1kg,Grocery,3,48,10,1809.708757467,GPay,Delivered,Y,4.5,Store-04
+1877,C195,Pooja Rao,M,32.132954545,9850580522,pooja.rao@@outlook.com,Hyderabad,2024-08-17,Biscuits Packet,Misc,1,30,0.05,28.5,paytm,Delivered,N,3.7,Store-03
+1829,C392,Sai Reddy,M,15,9876543210,sai.reddy@@outlook.com,Vizag,2026-03-02,Toor Dal 1kg,Grocery,7,165,0,1155,UPI,Pending,Y,3.7,Website
+1800,C356,Naveen Goud,M,64,9876543210,naveen.goud@@outlook.com,Bangalore,2024-11-17,Rice 5kg,Grocery,5,320,0.1,1440,Net Banking,Delivered,Y,5,Online
+1719,C368,Ramesh Patel,Other,52,1234567890,ramesh.patel@@outlook.com,Bangalore,2025-01-05,Sunflower Oil 1L,Grocery,4,140,0,1809.708757467,paytm,Cancelled,Y,2,Store-05
+1900,C276,Naveen Gupta,Other,55,9061570381,naveen.gupta@@outlook.com,Chennai,2024-07-03,Rice 5kg,Grocery,10,320,5,3195,Cash,Delivered,Y,3.7,Website
+1777,C407,Kiran Singh,Other,25,9183146534,kiran.singh@@outlook.com,Hyderabad,2026-12-05,Toor Dal 1kg,Grocery,5,165,15,810,paytm,Delivered,Y,1,Store-03
+1736,C382,Sneha Das,Other,15,9342010721,sneha.das@gmail.com,Hyderabad,2024-11-05,Biscuits Packet,Snacks,6,30,0.05,1809.708757467,Cash,Delivered,Y,5,Online
+1765,C409,Anil Babu,F,25,99372 41907,anil.babu@gmail.com,Chennai,2025-03-04,Soap Bar,Personal Care,2,42,10,75.6,paytm,Cancelled,N,4,Online
+1786,C356,Kiran Rao,F,32.132954545,9314828848,kiran.rao@gmail.com,Hyderabad,2024-08-31,Detergent 1kg,Household,7,120,15,840,Net Banking,Pending,N,3.7,Store-05
+1744,C299,Manoj Varma,F,25,9788884633,manoj.varma@gmail.com,Vizag,2025-03-14,Notebook,Stationery,4,55,10,220,UPI,in-transit,Y,1,Store-01
+1876,C465,Ramesh Reddy,F,25,9982033120,ramesh.reddy@gmail.com,Bangalore,2025-01-17,Biscuits Packet,Snacks,2,30,10,60,Credit Card,in-transit,Y,5,Store-02
+1861,C258,Ramesh Joshi,F,9,9820983920,ramesh.joshi@gmail.com,Guntur,2024-07-04,Rice 5kg,Grocery,3,320,15,960,Cash,Delivered,N,3.7,Online

@@ -46,6 +46,3 @@ The dashboard (`dashboard/Retail_sales_dashboard.pbix`) connects to the cleaned 
 ├── images/         screenshots
 └── README.md
 ```
-
-## 👤 Author
-**Nikhil**: [LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/Nikhil4318)
